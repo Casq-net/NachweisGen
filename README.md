@@ -1,5 +1,8 @@
 # NachweisGen
 
+<img width="1200" height="630" alt="Banner" src="https://github.com/user-attachments/assets/3c2ac8e4-debe-498b-82d2-ed654863fb26" />
+
+
 ## ✨ Features
 
 - **100 % Lokal & Datenschutzkonform:** Alle Dateien werden nur lokal in deinem Browser verarbeitet. Es findet kein Upload auf einen Server statt.
