@@ -627,8 +627,7 @@ return out}
 function packSchool(ls,H){H=H>0?H:8;const g=new Map();
 ls.forEach(x=>{const v=g.get(x.s)||{s:x.s,ts:[],n:0};v.n++;if(x.t&&!v.ts.includes(x.t))v.ts.push(x.t);g.set(x.s,v)});
 let a=[...g.values()];if(a.length>4){const r=a.slice(3);a=a.slice(0,3);a.push({s:r.map(x=>x.s).join(' / '),ts:r.flatMap(x=>x.ts),n:r.reduce((q,x)=>q+x.n,0)})}
-const tot=a.reduce((q,x)=>q+x.n,0),h=a.map(x=>Math.round(H*x.n/tot*4)/4),d=Math.round((H-h.reduce((q,x)=>q+x,0))*4)/4;
-if(d)h[h.indexOf(Math.max(...h))]+=d;
+const h=a.map(x=>x.n*1.5);
 return a.map((x,i)=>({t:'Berufsschule, '+x.s+(x.ts.length?': '+x.ts.join('; '):''),h:fh(h[i])}))}
 function schMap(files){const m={};for(const f of files){if(!f.sch)continue;const by={};f.sch.forEach(x=>(by[x.day]??=[]).push(x));for(const d in by)m[d]=by[d]}return m}
 /*END*/
